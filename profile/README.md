@@ -5,7 +5,7 @@
 <h3 align="center">MishMesh Network (MMN)</h3>
 
 <p align="center">An open-source community network built from devices people already own.<br>
-Old routers and phones become mesh points that keep people connected when the internet is down.</p>
+Any unused router or phone can become a mesh point of a private network that belongs to the people who run it:<br>no company in control, no tracking, free to use. It also works without the internet.</p>
 
 <p align="center">
   <a href="https://mishmesh.network">Website</a> ·
