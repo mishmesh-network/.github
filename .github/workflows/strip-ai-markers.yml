@@ -159,7 +159,9 @@ jobs:
               if not number or not trusted(pr["user"]["login"]):
                   print(f"#{number}: pull request author has no write access, nothing edited.")
               elif event_name == "pull_request_target":
-                  fix(f"repos/{repo}/issues/{number}", f"#{number} description")
+                  # The pulls endpoint needs only pull-requests access (issues/{n} needs issues: read
+                  # in private repositories).
+                  fix(f"repos/{repo}/pulls/{number}", f"#{number} description")
               elif event_name == "issue_comment":
                   cid = event["comment"]["id"]
                   fix(f"repos/{repo}/issues/comments/{cid}", f"#{number} comment {cid}")
