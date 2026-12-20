@@ -1,0 +1,6 @@
+{
+  "name": "Strip AI markers",
+  "description": "Removes AI tool signatures from pull request descriptions and comments written by the MishMesh Team. Never edits external contributions.",
+  "iconName": "octicon shield-check",
+  "categories": ["Automation"]
+}
