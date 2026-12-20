@@ -1,0 +1,3 @@
+# Code owners: the MishMesh Team (GitHub team mishmesh-network/mishmesh-team).
+# The reusable workflows here run in every repository of the organization.
+*    @mishmesh-network/mishmesh-team
